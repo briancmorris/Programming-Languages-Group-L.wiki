@@ -40,4 +40,4 @@ Once a player has discarded or drawn, the player's turn ends, and begins the nex
 
 If a player has discarded all cards in their hand, the round ends, and they gain a round victory.
 
-Once a player has accumulated 3 round victories, the game ends, and the player wins.
+Once a player has accumulated 3 round victories, the game ends, and the player wins the game.
