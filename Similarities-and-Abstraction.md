@@ -1,7 +1,9 @@
 ## Similarities
 
-* Use full deck of regular playing cards
-* u
+* Use full **DECK** of regular playing **CARDS**
+* **PLAYERS** take **TURNS**
+* Each **PLAYER** has a **HAND** of **CARDS**
+* Set win conditions
 
 ## Abstractions
 
@@ -25,3 +27,11 @@ Hand Class
 Player Class
   -  Knows name
   -  Knows hand
+  -  Knows bets and money on hand (abstracted to score?)
+  -  Some games have "special" players (like the dealer in blackjack).  Perhaps Dealer is a SubClass of Player?
+
+State Machine (Turns)
+  -  Players take turns.  Easy to implement an FSM here.
+
+Betting/Chips
+  -  Blackjack will need some sort of betting implementation.  Could be abstracted to score keeping of some sort.
