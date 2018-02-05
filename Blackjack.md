@@ -18,7 +18,7 @@ Before each deal, players place bets in chips.  Usually tables have a minimum an
 
 ## **Initial Deal:**  
 
-The dealer shuffles the cards and then deals one face up card to every player, including himself/herself.  After this, the dealer deals an additional face up card to all the players but gives himself/herself a face **down** card.  This way, ever player (and the dealer) knows the value of their hand, but no one knows the value of the dealer's hand.
+The dealer shuffles the cards and then deals one face up card to every player, including himself/herself.  After this, the dealer deals an additional face up card to all the players but gives himself/herself a face **down** card.  This way, every player (and the dealer) knows the value of their hand, but no one knows the value of the dealer's hand.
 
 If the player's first two cards add up to 21, then this is called a natural.  If any player has a natural and the dealer does not, the dealer immediately pays that player **1.5x** the amount of his/her bet.
 
