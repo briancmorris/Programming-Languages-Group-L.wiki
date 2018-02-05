@@ -31,8 +31,15 @@ Hand Class
 Player Class
   -  Knows name
   -  Knows Hand
-  -  Knows next player (or number, to indicate play direction)
   -  Score (rounds won-bartok, money/chips-blackjack)
+
+Game Class
+  -  Knows players
+  -  Knows player order (turns)
+  -  Knows decks (draw/discard piles)
+  -  Knows round number
+  -  Knows win conditions
+  -  Knows penalties/specific rules
 
 State Machine (Turns)
   -  Players take turns.  Easy to implement an FSM here.
@@ -44,6 +51,6 @@ Betting/Chips
   -  Need a betting state in the state machine.
 
 ## Specifics for Bartok:
-- Skipping a player
-- Discarding multiple cards at a time
-- Shuffling discarded cards into draw pile once it runs out (leave top discarded card to allow play to continue)
+- Mechanics to skip a player's turn.
+- The ability to discard multiple cards at a time.
+- Re-shuffling discarded cards into the draw pile once the draw pile is empty (leave the top discarded card to allow play to continue).
