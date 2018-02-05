@@ -1,5 +1,5 @@
 ## Similarities
-
+* Use a common **GAME** space to maintain players and decks
 * Use full **DECK** of regular playing **CARDS**
 * **PLAYERS** take **TURNS**
 * Each **PLAYER** has a **HAND** of **CARDS**
@@ -7,11 +7,11 @@
 
 ## Differences
 
-* In Blackjack, the player accumulates points by drawing cards and in Bartok, the player gets them by discarding cards.
-* The role of the dealer in Bartok is that of a normal player, but in Blackjack they have special mechanics for dealing and counting score.
-* In Bartok a player can interfere with other players, while in Blackjack they cannot.
+* In Blackjack, the player accumulates points by drawing cards and in Bartok, the player gets points by discarding cards.
+* The role of the dealer in Bartok is that of a normal player, but in Blackjack they have special mechanics for dealing cards to players and counting their score.
+* In Bartok a player can interfere with another player's turn, while in Blackjack they cannot.
 * Blackjack involves betting but Bartok doesn't.
-* In Bartok there is a defined winner, but in Blackjack the definition of winner can vary (winning the game/making money off bets)
+* In Bartok there is a defined winner of the game, but in Blackjack the definition can vary (breaking even/earning additional money, being the highest earning player).
 
 ## Abstractions
 
