@@ -5,6 +5,14 @@
 * Each **PLAYER** has a **HAND** of **CARDS**
 * Set win conditions
 
+## Differences
+
+* In Blackjack, the player accumulates points by drawing cards and in Bartok, the player gets them by discarding cards.
+* The role of the dealer in Bartok is that of a normal player, but in Blackjack they have special mechanics for dealing and counting score.
+* In Bartok a player can interfere with other players, while in Blackjack they cannot.
+* Blackjack involves betting but Bartok doesn't.
+* In Bartok there is a defined winner, but in Blackjack the definition of winner can vary (winning the game/making money off bets)
+
 ## Abstractions
 
 Card Class
