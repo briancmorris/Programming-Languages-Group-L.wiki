@@ -14,24 +14,26 @@ Card Class
   -  Knows owner (Probably Deck or Player)
 
 Deck Class
-  -  List of Cards.
+  -  List of Cards
   -  Knows size
   -  Need methods for shuffling, dealing, etc.
 
 Hand Class
-  -  List of Cards for a player.
+  -  List of Cards for a Player.
   -  Knows size
   -  Knows contents
-  -  Knows owner
+  -  Knows owner (Player)
 
 Player Class
   -  Knows name
-  -  Knows hand
+  -  Knows Hand
   -  Knows bets and money on hand (abstracted to score?)
-  -  Some games have "special" players (like the dealer in blackjack).  Perhaps Dealer is a SubClass of Player?
 
 State Machine (Turns)
   -  Players take turns.  Easy to implement an FSM here.
 
+## Specifics for Blackjack:
 Betting/Chips
   -  Blackjack will need some sort of betting implementation.  Could be abstracted to score keeping of some sort.
+  -  Some games have "special" players (like the dealer in blackjack).  Perhaps Dealer is a SubClass of Player?
+  -  Need a betting state in the state machine.
