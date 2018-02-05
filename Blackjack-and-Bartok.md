@@ -1,6 +1,6 @@
 # Blackjack
 
-**Deck:**  
+## **Deck:**  
 
 Uses a standard 52-pack of cards
 
