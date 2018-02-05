@@ -24,6 +24,8 @@ During a player's turn, a player must discard a single card to the discard pile 
 
 If a player is unable to discard a card, they must draw a single card from the draw pile.
 
+**Additional Discard/Draw Rules:**
+
 * If one card remains in a player's hand, they must claim "Bartok". If a player fails to claim "Bartok", the player must draw a card.
 
 * If a player discards a King, the next player skips their turn and must draw 2 additional cards.
