@@ -12,6 +12,7 @@ Card Class
   -  Knows Card ID (perhaps?  Might be useful to have each card have a unique ID)
   -  Knows rank (number value)
   -  Knows owner (Probably Deck or Player)
+  -  Face Up / Face Down
 
 Deck Class
   -  List of Cards
