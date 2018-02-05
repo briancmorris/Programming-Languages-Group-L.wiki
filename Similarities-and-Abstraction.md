@@ -28,8 +28,8 @@ Hand Class
 Player Class
   -  Knows name
   -  Knows Hand
-  -  Knows bets and money on hand (abstracted to score?)
   -  Knows next player (or number, to indicate direction)
+  -  Rounds Won / Score (money/chips)
 
 State Machine (Turns)
   -  Players take turns.  Easy to implement an FSM here.
