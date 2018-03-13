@@ -16,7 +16,7 @@ Once a player has accumulated 3 round victories, the player wins and the game en
 
 ## **Initial Deal:**  
 
-The dealer shuffles the cards and then deals five face down cards to every player, including himself/herself.  After this, the dealer deals an additional face up to the center of the table to initialize the discard pile. The remaining cards remain face down as a draw pile to draw from. Play begins with the person immediately to the left of the dealer.
+The dealer shuffles the cards and then deals five face down cards to every player, including himself/herself.  After this, the dealer deals an additional face up to the center of the table to initialize the discard pile. The remaining cards remain face down as a draw pile to draw from. Play begins with the dealer.
 
 ## **Play**:  
 
